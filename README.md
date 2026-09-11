@@ -2,11 +2,11 @@
 
 Electrical & Computer Engineering @ University of Seoul · Seoul, South Korea
 
-I build **camera systems from the sensor up** — MIPI capture on FPGA fabric, video pipelines on embedded SoCs, and inference at the edge. Most of my repositories are the working record of that path: bring-up logs, pipeline ports, and measured results rather than polished demos.
+Embedded camera work — MIPI capture on FPGA fabric, video pipelines on embedded SoCs, inference at the edge. These repositories are mostly working records: bring-up logs, pipeline ports, and measured numbers.
 
 ---
 
-### What I work on
+### Repositories
 
 **Embedded Linux & edge AI**
 
@@ -38,10 +38,10 @@ I build **camera systems from the sensor up** — MIPI capture on FPGA fabric, v
 
 ---
 
-### Toolbox
+### Tools I use
 
-`C` `VHDL` `Verilog` `Python` · Vivado / Vitis · Buildroot · V4L2 · GStreamer · TensorRT · eBPF / bpftrace · Yocto-adjacent embedded Linux
+`C` `VHDL` `Verilog` `Python` · Vivado / Vitis · Buildroot · V4L2 · TensorRT · eBPF / bpftrace
 
 ### Currently
 
-RISC-V SoC camera firmware — secure boot, TLS video transport, and hardened web management on a bare BSP.
+RISC-V SoC camera firmware on a bare BSP — TLS video transport, web management UI, integrity self-test.
